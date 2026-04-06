@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "PACEBOT",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "PACEBOT",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "7L_SMP_is_real.aternos.me",
-    "port": 62213,
+    "ip": "Pacegroupchatserver.aternos.me",
+    "port": 43904,
     "version": "",
     "try-creative": false
   },
@@ -29,12 +29,10 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 1200,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
-      ]
+        "Welcome To PACE Minecraft Server",
+       ]
     },
     "chat-log": true,
     "auto-reconnect": true,
@@ -42,9 +40,9 @@
     "max-reconnect-delay": 120000
   },
   "movement": {
-    "enabled": true,
+    "enabled": false,
     "circle-walk": {
-      "enabled": true,
+      "enabled": false,
       "radius": 4,
       "speed": 3000
     },
@@ -53,7 +51,7 @@
       "interval": 5000
     },
     "random-jump": {
-      "enabled": true,
+      "enabled": false,
       "interval": 10000
     }
   },
@@ -73,8 +71,8 @@
     "place-night": false
   },
   "discord": {
-    "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "enabled": true,
+    "webhookUrl": "https://discord.gg/SKwdX47y",
     "events": {
       "connect": true,
       "disconnect": true,
@@ -82,6 +80,6 @@
     }
   },
   "chat": {
-    "respond": true
+    "respond": false
   }
 }
